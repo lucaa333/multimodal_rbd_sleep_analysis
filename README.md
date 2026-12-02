@@ -27,17 +27,20 @@ Run the notebooks in `notebooks` in order, from 01 to 04.
 
 ```
 notebooks/
-├── 01_data_quality.ipynb            recording checks and channel selection
-├── 02_preprocessing.ipynb           sleep staging and feature extraction
-├── 03_split_and_distribution.ipynb  data splits and feature distributions
-├── 04_model_comparison.ipynb        model comparison, training and test
-├── edf_quality.py                   EDF reading and signal quality checks
-├── sleep_staging.py                 sleep staging with YASA and GSSC
-└── result_cache.py                  cache for results per recording
-scripts/                             download and organization of the dataset
+├── 01_data_quality.ipynb               recording checks and channel selection
+├── 02_preprocessing.ipynb              sleep staging and feature extraction
+├── 03_split_and_distribution.ipynb     data splits and feature distributions
+├── 04_model_comparison.ipynb           model comparison, training and test
+├── 05_feature_group_optimization.ipynb optimization of the feature groups      
+├── edf_quality.py                      EDF reading and signal quality checks
+├── sleep_staging.py                    sleep staging with YASA and GSSC
+└── result_cache.py                     cache for results per recording
+
+scripts/                                download and organization of the dataset
 outputs/
-├── 01_data_quality/                 channel selections
-├── 02_preprocessing/                features, sleep stages and figures
-├── 03_split_and_distribution/       splits and figures
-└── 04_model_comparison/             figures and trained models
+├── 01_data_quality/                    channel selections
+├── 02_preprocessing/                   features, sleep stages and figures
+├── 03_split_and_distribution/          splits and figures
+├── 04_model_comparison/                figures and trained models
+└── 05_feature_group_optimization/      tables and figures 
 ```
